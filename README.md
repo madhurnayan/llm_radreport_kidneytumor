@@ -1,0 +1,1 @@
+We used electronic health record data from a large academic hospital to retreive radiology reports related to kidney tumors. We then developed prompts and regular expressions to extraction information related to kidney tumors.
